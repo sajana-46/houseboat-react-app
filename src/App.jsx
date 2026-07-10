@@ -7,6 +7,7 @@ import DeleteHouseboat from './components/DeleteHouseboat'
 import SearchHouseboat from './components/SearchHouseboat'
 import AddHouseboat from './components/AddHouseboat'
 import {BrowserRouter,Routes,Route}from 'react-router-dom'
+import ViewHouseboat from './components/ViewHouseboat'
 
 
 function App() {
@@ -19,6 +20,7 @@ function App() {
       <Route path='/' element={<AddHouseboat/>} />
       <Route path='/search' element={<SearchHouseboat/>} />
       <Route path='/delete' element={<DeleteHouseboat/>} />
+      <Route path='/view' element={<ViewHouseboat/>} />
       
        
       

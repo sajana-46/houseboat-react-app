@@ -15,6 +15,7 @@ const NavigationBar = () => {
         <Link class="nav-link" to="/">Add HouseBoat</Link>
         <Link class="nav-link" to="/search">Search HouseBoat</Link>
          <Link class="nav-link" to="/delete">Delete HouseBoat</Link>
+         <Link class="nav-link" to="/view">View Houseboat</Link>
         
         
          
